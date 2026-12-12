@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8e8ed">
+  <title>A little world for you ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="portrait-wallpaper" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="sparkles" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">a little world <span>♡</span></div>
+    <div class="topbar-actions"><button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Play birthday music"><span aria-hidden="true">♫</span><span class="music-label">Music</span></button><div class="page-count" id="pageCount">01 / 08</div></div>
+  </header>
+
+  <main id="app">
+    <section class="page active" data-page="0" id="welcome">
+      <div class="hero-card">
+        <div class="hero-photo">
+          <img src="assets/hero-portrait.webp" alt="A favourite portrait">
+          <span class="hero-photo-wash" aria-hidden="true"></span>
+          <span class="hero-photo-caption">a day for your beautiful heart</span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">MADE WITH LOVE, JUST FOR YOU</p>
+          <h1>Today feels a little<br><em>more magical.</em></h1>
+          <p class="lead">A small world of sweet words, shared memories, and birthday surprises—made only for you.</p>
+          <button class="primary hero-cta" id="openSurprise" type="button">Open your surprise <span aria-hidden="true">↗</span></button>
+          <p class="hero-whisper">take your time, beautiful</p>
+        </div>
+        <span class="hero-scribble">it's your day ✧</span>
+        <span class="hero-heart heart-one" aria-hidden="true">♡</span>
+        <span class="hero-heart heart-two" aria-hidden="true">♡</span>
+        <span class="hero-sparkle sparkle-one" aria-hidden="true">✧</span>
+        <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+      </div>
+      <div class="float-balloon balloon-a"></div><div class="float-balloon balloon-b"></div>
+      <p class="tiny-note">take your time · there's a little something on every page</p>
+    </section>
+
+    <section class="page" data-page="1">
+      <div class="section-kicker">A LITTLE CELEBRATION</div>
+      <h2>Another year of <em>being you.</em></h2>
+      <p class="section-intro">A whole lot of moments, little adventures and memories that make your story yours.</p>
+      <div class="age-panel">
+        <div class="age-flower">✿</div>
+        <p class="eyebrow">YOUR JOURNEY SO FAR</p>
+        <div class="age-years" id="ageYears">Your age will appear here</div>
+        <div class="time-grid">
+          <div><strong id="ageDays">—</strong><span>days</span></div>
+          <div><strong id="ageHours">—</strong><span>hours</span></div>
+          <div><strong id="ageMinutes">—</strong><span>minutes</span></div>
+          <div><strong id="ageSeconds">—</strong><span>seconds</span></div>
+        </div>
+        <p class="age-footnote" id="ageFootnote">Every year, every day, every little moment — worth celebrating.</p>
+      </div>
+      <div class="page-actions"><button class="secondary" data-prev>Back</button><button class="primary" data-next>Keep going <span>↗</span></button></div>
+    </section>
+
+    <section class="page" data-page="2">
+      <div class="section-kicker">SOMETHING FROM THE HEART</div>
+      <h2>A letter, <em>just for you.</em></h2>
+      <p class="section-intro">There's no rush. Tap the envelope when you're ready.</p>
+      <div class="letter-stage">
+        <button class="envelope" id="openLetter" aria-label="Open the birthday letter">
+          <span class="envelope-flap"></span><span class="envelope-heart">♡</span><span class="envelope-label">A note for you</span>
+        </button>
+        <article class="letter" id="letter">
+          <button class="letter-close" id="closeLetter" type="button" aria-label="Close letter">×</button>
+          <p class="eyebrow">TO MY FAVOURITE PERSON</p>
+          <h3>Happy birthday, beautiful.</h3>
+          <p>Today is all about you — your smile, your kindness, your little quirks, and all the things that make you wonderfully you.</p>
+          <p>I hope this new chapter brings you the kind of happiness that stays, the kind of moments you wish could last a little longer, and every little thing your heart has been hoping for.</p>
+          <p class="signature">With lots of love, <span>♡</span></p>
+          <p class="tiny-note">We'll make this letter truly yours together.</p>
+        </article>
+      </div>
+      <div class="page-actions"><button class="secondary" data-prev>Back</button><button class="primary" data-next>There's more <span>↗</span></button></div>
+    </section>
+
+    <section class="page" data-page="3">
+      <div class="section-kicker">A FEW THINGS I ADORE</div>
+      <h2>Little things that make you <em>you.</em></h2>
+      <p class="section-intro">Swipe the cards — each one holds a little appreciation.</p>
+      <div class="swipe-wrap">
+        <div class="appreciation-card" id="appreciationCard">
+          <span class="card-number" id="cardNumber">01 / 05</span>
+          <div class="card-icon" id="cardIcon">✿</div>
+          <h3 id="cardTitle">Your smile</h3>
+          <p id="cardText">The kind that makes an ordinary moment feel a little brighter.</p>
+          <span class="card-foot">A LITTLE THING I LOVE ABOUT YOU ♡</span>
+        </div>
+        <div class="swipe-controls"><button class="round-btn" id="cardPrev" aria-label="Previous card">←</button><span>SWIPE OR TAP</span><button class="round-btn" id="cardNext" aria-label="Next card">→</button></div>
+      </div>
+      <div class="page-actions"><button class="secondary" data-prev>Back</button><button class="primary" data-next>Next chapter <span>↗</span></button></div>
+    </section>
+
+    <section class="page" data-page="4">
+      <div class="section-kicker">A LITTLE BIT OF US</div>
+      <h2>Some moments are <em>keepsakes.</em></h2>
+      <p class="section-intro">A space for a couple of favourite memories. We'll add your photos here when you're ready.</p>
+      <div class="memory-grid">
+        <div class="memory-photo memory-main"><img src="assets/portrait-2.webp" alt="A favourite moment"><span>one of your lovely moments</span></div>
+        <div class="memory-placeholder"><div class="polaroid-mark">♡</div><p>Our photo goes here</p><small>one favourite memory</small></div>
+      </div>
+      <p class="tiny-note">We'll replace or add to these with your chosen pictures together.</p>
+      <div class="page-actions"><button class="secondary" data-prev>Back</button><button class="primary" data-next>Watch your movie <span>↗</span></button></div>
+    </section>
+
+    <section class="page" data-page="5">
+      <div class="section-kicker">A LITTLE MOVIE, STARRING YOU</div>
+      <h2>Press play, <em>beautiful.</em></h2>
+      <p class="section-intro">Your birthday reel deserves its own little premiere.</p>
+      <div class="video-frame">
+        <div class="film-holes"></div>
+        <div class="video-placeholder"><div class="play-icon">▶</div><p>Your birthday reel will appear here</p><small>Add your finished video as <b>assets/birthday-reel.mp4</b></small></div>
+        <div class="film-holes bottom"></div>
+      </div>
+      <p class="tiny-note">The video player will activate automatically when the reel file is added.</p>
+      <div class="page-actions"><button class="secondary" data-prev>Back</button><button class="primary" data-next>Let's play <span>↗</span></button></div>
+    </section>
+
+    <section class="page" data-page="6">
+      <div class="section-kicker">THE FUN LITTLE CORNER</div>
+      <h2>Ready for a few <em>surprises?</em></h2>
+      <p class="section-intro">Three tiny games. No pressure — just for fun.</p>
+      <div class="game-tabs">
+        <button class="game-tab active" data-game="scratch">01 · Scratch</button>
+        <button class="game-tab" data-game="quiz">02 · Quiz</button>
+        <button class="game-tab" data-game="gift">03 · Pick a gift</button>
+      </div>
+      <div class="game-panel active" id="game-scratch">
+        <h3>Scratch to reveal a little note</h3>
+        <div class="scratch-area"><div class="scratch-message">You are someone's favourite reason to smile. ♡</div><canvas id="scratchCanvas"></canvas></div>
+        <p class="tiny-note">Use your finger or mouse to scratch away the pink layer.</p>
+      </div>
+      <div class="game-panel" id="game-quiz">
+        <h3>Quick little birthday quiz</h3>
+        <p id="quizQuestion">Which word describes you best?</p>
+        <div class="quiz-options" id="quizOptions">
+          <button>Kind-hearted</button><button>Funny</button><button>Adventurous</button>
+        </div>
+        <p id="quizFeedback" class="quiz-feedback">Pick the answer that feels most like you.</p>
+      </div>
+      <div class="game-panel" id="game-gift">
+        <h3>Choose a tiny surprise</h3>
+        <div class="gift-options">
+          <button class="gift-box" data-gift="A reminder that you're loved more than you know.">🎀<span>Box one</span></button>
+          <button class="gift-box" data-gift="Your smile is still one of my favourite things.">🎁<span>Box two</span></button>
+          <button class="gift-box" data-gift="A year full of lovely surprises is waiting for you.">💝<span>Box three</span></button>
+        </div>
+        <p id="giftReveal" class="quiz-feedback">Pick one box to reveal your message.</p>
+      </div>
+      <div class="page-actions"><button class="secondary" data-prev>Back</button><button class="primary" data-next>One last thing <span>↗</span></button></div>
+    </section>
+
+    <section class="page final-page" data-page="7">
+      <div class="final-sparkle">✧</div>
+      <div class="section-kicker">UNTIL THE NEXT LITTLE ADVENTURE</div>
+      <h2>Happy birthday,<br><em>my favourite human.</em></h2>
+      <p class="final-message">I hope today feels as lovely, warm and special as you make the world around you.</p>
+      <div class="cake" id="cake"><div class="candle candle-one"><i></i></div><div class="candle candle-two"><i></i></div><div class="candle candle-three"><i></i></div><div class="cake-top"></div><div class="cake-body"></div><div class="cake-plate"></div></div>
+      <button class="primary" id="celebrate">Celebrate again ✨</button>
+      <p class="tiny-note">Made with love, one little detail at a time.</p>
+      <div class="page-actions"><button class="secondary" data-prev>Go back</button><button class="secondary" id="restart">Start from the beginning ↺</button></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Page navigation">
+    <button id="navPrev" aria-label="Previous page">←</button>
+    <div class="nav-dots" id="navDots"></div>
+    <button id="navNext" aria-label="Next page">→</button>
+  </nav>
+  <div id="confettiLayer" aria-hidden="true"></div>
+  <audio id="birthdayMusic" preload="metadata" loop></audio>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>
